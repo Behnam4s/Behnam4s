@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Behnam</h1>
-<h3 align="center">Founder of Noyan Organic 🍯 | Full-stack Developer | Tech Explorer</h3>
+<h3 align="center"> Full-stack Developer  |  Founder of Noyan Organic  |  Tech Explorer</h3>
 
 <p align="center">
   <a href="https://github.com/behnam4s" target="_blank">
